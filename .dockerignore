@@ -1,0 +1,6 @@
+.codex/
+.git/
+warehouse/
+reports/
+__pycache__/
+*.pyc

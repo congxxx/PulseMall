@@ -1,0 +1,19 @@
+# Generated data and warehouse outputs
+data/raw/*.csv
+warehouse/
+reports/
+
+# Local Codex/plugin cache
+.codex/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Editors and OS files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
